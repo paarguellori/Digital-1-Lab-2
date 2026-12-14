@@ -1,6 +1,6 @@
 # Informe de laboratorio 2: sumadores, sumador/restador, reto de la caldera y displays de 7 segmentos
 
-**Curso:** Electrónica Digital I · **Fecha del informe:** 14 de diciembre de 2026
+**Curso:** Electrónica Digital I
 
 **Integrantes:**
 
@@ -460,7 +460,7 @@ El script compila cada testbench con `iverilog -Wall`, lo ejecuta con `vvp`, gua
 
 ### 5.2 Resultados
 
-Salida completa de la simulación (Icarus Verilog 12.0, 14 de diciembre de 2026). Los archivos están en [`evidencias/simulacion/`](evidencias/simulacion/).
+Salida completa de la simulación (Icarus Verilog 12.0). Los archivos están en [`evidencias/simulacion/`](evidencias/simulacion/).
 
 ```text
 VCD info: dumpfile tb_sum.vcd opened for output.
@@ -546,7 +546,7 @@ bash run_all.sh build
 
 ### 6.2 Resultados de la compilación
 
-Compilamos con Quartus Prime Lite 25.1std, Build 1129, en Linux, el 14 de diciembre de 2026, con `bash run_all.sh build` desde `codigo/`. Los tres terminaron con 0 errores. Los reportes, el registro de mensajes de cada compilación (`flow.log`) y los archivos `.sof` están en [`evidencias/quartus/`](evidencias/quartus/).
+Compilamos con Quartus Prime Lite 25.1std, Build 1129, en Linux, con `bash run_all.sh build` desde `codigo/`. Los tres terminaron con 0 errores. Los reportes, el registro de mensajes de cada compilación (`flow.log`) y los archivos `.sof` están en [`evidencias/quartus/`](evidencias/quartus/).
 
 **Tabla 8.** Recursos usados y retardo máximo.
 
