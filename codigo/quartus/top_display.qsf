@@ -1,0 +1,42 @@
+# Lab 2 parte 2 - A +/- B en displays de 7 segmentos - CoreEP4CE6 (EP4CE6E22C8) sobre DVK601
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22C8
+set_global_assignment -name TOP_LEVEL_ENTITY top_display
+set_global_assignment -name VERILOG_FILE ../src/sum1bit.v
+set_global_assignment -name VERILOG_FILE ../src/sum4bit.v
+set_global_assignment -name VERILOG_FILE ../src/addsub4.v
+set_global_assignment -name VERILOG_FILE ../src/signo_mag.v
+set_global_assignment -name VERILOG_FILE ../src/bin2bcd.v
+set_global_assignment -name VERILOG_FILE ../src/bcd7seg.v
+set_global_assignment -name VERILOG_FILE ../src/top_display.v
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_WEAK_PULLUP "AS INPUT TRI-STATED WITH WEAK PULL-UP"
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+
+# Entradas (interruptores externos en cabezal 32I/Os_1)
+set_location_assignment PIN_59 -to A[0]
+set_location_assignment PIN_60 -to A[1]
+set_location_assignment PIN_64 -to A[2]
+set_location_assignment PIN_65 -to A[3]
+set_location_assignment PIN_66 -to B[0]
+set_location_assignment PIN_67 -to B[1]
+set_location_assignment PIN_68 -to B[2]
+set_location_assignment PIN_69 -to B[3]
+set_location_assignment PIN_70 -to Op
+# Display de unidades, segmentos a..g (cabezal 16I/Os_1)
+set_location_assignment PIN_58 -to seg_unidades[0]
+set_location_assignment PIN_55 -to seg_unidades[1]
+set_location_assignment PIN_54 -to seg_unidades[2]
+set_location_assignment PIN_53 -to seg_unidades[3]
+set_location_assignment PIN_52 -to seg_unidades[4]
+set_location_assignment PIN_51 -to seg_unidades[5]
+set_location_assignment PIN_50 -to seg_unidades[6]
+# Display de decenas, segmentos a..g
+set_location_assignment PIN_49 -to seg_decenas[0]
+set_location_assignment PIN_46 -to seg_decenas[1]
+set_location_assignment PIN_44 -to seg_decenas[2]
+set_location_assignment PIN_43 -to seg_decenas[3]
+set_location_assignment PIN_42 -to seg_decenas[4]
+set_location_assignment PIN_39 -to seg_decenas[5]
+set_location_assignment PIN_38 -to seg_decenas[6]
+# Display de signo: solo segmento g
+set_location_assignment PIN_34 -to seg_signo_g

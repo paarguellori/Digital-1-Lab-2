@@ -1,0 +1,3 @@
+VCD info: dumpfile tb_tops.vcd opened for output.
+PASS tb_tops: 512 combinaciones sin errores
+../tb/tb_tops.v:46: $finish called at 2560000 (1ps)

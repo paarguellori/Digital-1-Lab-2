@@ -1,0 +1,5 @@
+VCD info: dumpfile tb_display.vcd opened for output.
+15+15 -> dec=1001111 uni=0111111 signo=0 (esperado 30)
+3-7   -> dec=0111111 uni=1100110 signo=1 (esperado -4)
+PASS tb_display: 512 combinaciones sin errores
+../tb/tb_display.v:37: $finish called at 2570000 (1ps)

@@ -1,0 +1,25 @@
+# Lab 2 - reto caldera - CoreEP4CE6 (EP4CE6E22C8) sobre DVK601
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22C8
+set_global_assignment -name TOP_LEVEL_ENTITY top_caldera
+set_global_assignment -name VERILOG_FILE ../src/sum1bit.v
+set_global_assignment -name VERILOG_FILE ../src/sum4bit.v
+set_global_assignment -name VERILOG_FILE ../src/addsub4.v
+set_global_assignment -name VERILOG_FILE ../src/caldera.v
+set_global_assignment -name VERILOG_FILE ../src/top_caldera.v
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_WEAK_PULLUP "AS INPUT TRI-STATED WITH WEAK PULL-UP"
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+
+set_location_assignment PIN_59 -to T[0]
+set_location_assignment PIN_60 -to T[1]
+set_location_assignment PIN_64 -to T[2]
+set_location_assignment PIN_65 -to T[3]
+set_location_assignment PIN_66 -to L[0]
+set_location_assignment PIN_67 -to L[1]
+set_location_assignment PIN_68 -to L[2]
+set_location_assignment PIN_69 -to L[3]
+set_location_assignment PIN_70 -to Sel
+# LED de la placa (activos en bajo): L1=PROCESS, L2=PERFECT, L3=BURN
+set_location_assignment PIN_3  -to LED[0]
+set_location_assignment PIN_7  -to LED[1]
+set_location_assignment PIN_10 -to LED[2]

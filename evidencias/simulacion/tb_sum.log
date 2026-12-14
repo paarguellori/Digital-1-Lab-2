@@ -1,0 +1,5 @@
+VCD info: dumpfile tb_sum.vcd opened for output.
+7-5 = 2 (esperado 2) Co=1
+3-7 = 1100 (esperado 1100) Co=0
+PASS tb_sum: 512 combinaciones sin errores
+../tb/tb_sum.v:55: $finish called at 2570000 (1ps)

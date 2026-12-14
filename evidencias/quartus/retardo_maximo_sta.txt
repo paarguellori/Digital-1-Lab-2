@@ -1,0 +1,6 @@
+Retardo combinacional maximo entrada -> salida (Quartus Prime Lite 25.1std, Timing Analyzer,
+modelo lento de peor caso, report_path -from [all_inputs] -to [all_outputs]), 14 dic 2026:
+top_addsub  : 14.787 ns
+top_caldera : 17.867 ns
+top_display : 16.273 ns
+Incluye los buferes de entrada y salida de los pines. Script: retardo_maximo_sta.tcl

@@ -1,0 +1,11 @@
+Prueba de mutaciones (14 dic 2026, Icarus Verilog 12.0)
+Se introdujo a proposito un error en una copia del codigo y se corrio el testbench correspondiente.
+Si el testbench responde FAIL, detecta ese tipo de error.
+
+M1 sum1bit: Co = A & B (sin el termino Ci.(A^B))            -> FAIL tb_sum: 690 errores
+M2 addsub4: Ci = 0 (sin el +1 del complemento a 2)          -> FAIL tb_sum: 258 errores
+M3 caldera: BURN = ~zero (sin Co)                            -> FAIL tb_caldera: 120 errores
+M4 caldera: PERFECT = zero (sin Co)                          -> PASS tb_caldera (mutacion equivalente: R = 0 solo ocurre con T = L, y entonces Co = 1)
+M5 signo_mag: magnitud negativa = ~So (sin el +1)            -> FAIL tb_display: 120 errores
+M6 bcd7seg: digito 7 con el segmento f encendido             -> FAIL tb_display: 44 errores
+M7 top_caldera: LED sin invertir                             -> FAIL tb_tops: 512 errores

@@ -1,0 +1,6 @@
+VCD info: dumpfile tb_caldera.vcd opened for output.
+T<L (5,9)  PERFECT=0 PROCESS=1 BURN=0
+T=L (9,9)  PERFECT=1 PROCESS=0 BURN=0
+T>L (12,9) PERFECT=0 PROCESS=0 BURN=1
+PASS tb_caldera: 256 combinaciones sin errores
+../tb/tb_caldera.v:33: $finish called at 1295000 (1ps)
